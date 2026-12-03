@@ -1,0 +1,13 @@
+{
+  "img_size": 224,
+  "preprocessing": "tf.keras.applications.efficientnet.preprocess_input",
+  "prediction_threshold": 0.5,
+  "class_mapping": {
+    "0": "Non-Cancer",
+    "1": "Cancer"
+  },
+  "id_column": "isic_id",
+  "model_path": "skin_cancer_milk10k.keras",
+  "metadata_path": "metadata.csv",
+  "notes": "Binary image classifier (EfficientNetB0 transfer learning). Metadata is used only for exact ISIC-ID-based lookup/display, never as a model input and never fabricated."
+}
